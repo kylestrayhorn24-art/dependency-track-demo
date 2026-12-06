@@ -1,7 +1,7 @@
 
 name: SBOM to Dependency-Track
 
-on:
+"on":
   push:
     branches: [ "main" ]
   workflow_dispatch:
